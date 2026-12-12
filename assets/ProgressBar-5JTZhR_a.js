@@ -1,1 +1,0 @@
-import{j as r}from"./index-BxY4bA5b.js";function i({value:s,label:e}){const a=Math.round(Math.min(1,Math.max(0,s))*100);return r.jsx("div",{className:"progress",role:"progressbar","aria-label":e,"aria-valuemin":0,"aria-valuemax":100,"aria-valuenow":a,children:r.jsx("span",{style:{width:`${a}%`}})})}export{i as P};

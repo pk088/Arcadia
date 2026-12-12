@@ -1,0 +1,1 @@
+import{r as t}from"./index-DGtg44kg.js";function o(r,e,n){const u=t.useRef(r);t.useEffect(()=>{u.current=r}),t.useEffect(()=>{if(e===null)return;const s=setTimeout(()=>u.current(),e);return()=>clearTimeout(s)},[e,n])}export{o as u};

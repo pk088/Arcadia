@@ -21,7 +21,7 @@ export default function Navbar() {
     <header className="navbar">
       <div className="container navbar-inner">
         <Link to="/" className="brand" onClick={() => setOpen(false)}>
-          <img src="/favicon.svg" alt="" width="30" height="30" />
+          <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" width="30" height="30" />
           Arcadia
         </Link>
         <nav id="main-nav" className={open ? 'nav-links open' : 'nav-links'} aria-label="Main">

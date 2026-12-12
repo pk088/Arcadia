@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "node --test tests/logic.test.js"
+    "test": "node --test tests/logic.test.js",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "lucide-react": "^0.511.0",
@@ -17,7 +19,10 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.5.0",
+    "gh-pages": "^6.3.0",
     "vite": "^6.3.5"
   },
-  "engines": { "node": ">=20" }
+  "engines": {
+    "node": ">=20"
+  }
 }

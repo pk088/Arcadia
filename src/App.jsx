@@ -11,7 +11,7 @@ export default function App() {
       <SettingsProvider>
         <ToastProvider>
           <PlayerProvider>
-            <BrowserRouter>
+            <BrowserRouter basename={import.meta.env.BASE_URL}>
               <AppRoutes />
             </BrowserRouter>
           </PlayerProvider>

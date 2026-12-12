@@ -1,0 +1,1 @@
+import{r}from"./index-BxY4bA5b.js";function f(t,n=!0){const o=r.useRef(t);r.useEffect(()=>{o.current=t}),r.useEffect(()=>{if(!n)return;const s=e=>{!e.ctrlKey&&!e.metaKey&&!e.altKey&&o.current(e)};return window.addEventListener("keydown",s),()=>window.removeEventListener("keydown",s)},[n])}export{f as u};

@@ -1,0 +1,1 @@
+import{j as s,I as i,L as m}from"./index-BxY4bA5b.js";function x({icon:a="Gamepad2",title:n,message:r,actionTo:e,actionLabel:t}){return s.jsxs("div",{className:"empty glass",children:[s.jsx(i,{name:a,size:34}),s.jsx("h3",{children:n}),s.jsx("p",{children:r}),e&&s.jsx(m,{className:"btn btn-primary",to:e,children:t})]})}export{x as E};
